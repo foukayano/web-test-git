@@ -9,6 +9,4 @@ Site web de mon entreprise fictive : de création de jeux vidéo.
 
 - Accueil : accuil.html 
 
-## Auteur 
 
-De cock Ysaura. — 4e TT Informatique, INRACI 
